@@ -46,3 +46,7 @@ npm test
 ```
 
 Needs Node 20 or newer and no packages.
+
+## License
+
+[MIT](LICENSE)
