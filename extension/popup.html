@@ -14,11 +14,24 @@
   button { width: 100%; margin-top: 10px; padding: 7px; font: inherit; }
   p { margin: 8px 0 0; }
   #note { font-size: 12px; }
+  section { margin-top: 14px; border-top: 1px solid GrayText; padding-top: 10px; }
+  h2 { font-size: 14px; margin: 0; }
+  #report { white-space: pre-line; overflow-wrap: anywhere; }
 </style>
 <h1 id="file">Highlights</h1>
 <ul id="list"></ul>
 <button id="remove" hidden>Remove selected</button>
 <p id="status" role="status">Reading the project…</p>
 <p id="note"></p>
+<section>
+  <h2>Whole project</h2>
+  <button id="check">Check all .tex files</button>
+  <ul id="all"></ul>
+  <button id="some" hidden>Remove selected from all files</button>
+  <button id="every" hidden>Remove all highlights from all files</button>
+  <button id="undo" hidden>Undo the last removal in all files</button>
+  <p id="report" role="status"></p>
+</section>
+<script src="page.js"></script>
 <script src="popup.js"></script>
 </html>

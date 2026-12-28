@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Highlight Remover for Overleaf",
-  "version": "0.1.0",
-  "description": "Finds the highlight commands in the open LaTeX file and removes them, keeping the text.",
+  "version": "0.2.0",
+  "description": "Finds the highlight commands in the open LaTeX file or the whole project and removes them, keeping the text.",
   "permissions": ["activeTab", "scripting"],
   "action": { "default_popup": "popup.html", "default_title": "Remove highlights" },
   "minimum_chrome_version": "111",
