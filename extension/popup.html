@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Highlight Remover</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 300px; margin: 14px; font: 14px/1.45 system-ui, sans-serif; }
+  h1 { font-size: 14px; margin: 0 0 8px; overflow-wrap: anywhere; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  label { display: flex; align-items: center; gap: 8px; padding: 5px 0; cursor: pointer; }
+  .swatch { flex: none; width: 14px; height: 14px; border: 1px solid GrayText; border-radius: 3px; }
+  .name { flex: 1; overflow-wrap: anywhere; font-family: ui-monospace, monospace; font-size: 13px; }
+  .name small { display: block; font-family: system-ui, sans-serif; }
+  button { width: 100%; margin-top: 10px; padding: 7px; font: inherit; }
+  p { margin: 8px 0 0; }
+  #note { font-size: 12px; }
+</style>
+<h1 id="file">Highlights</h1>
+<ul id="list"></ul>
+<button id="remove" hidden>Remove selected</button>
+<p id="status" role="status">Reading the project…</p>
+<p id="note"></p>
+<script src="popup.js"></script>
+</html>
